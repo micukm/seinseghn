@@ -81,12 +81,10 @@ button{font:inherit;color:inherit}
   border:calc(2 * var(--u)) solid var(--sky-top);display:grid;place-items:center;padding:0;flex:none}
 .lock svg{width:calc(15 * var(--u));height:calc(15 * var(--u));display:block}
 .rays{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
-.gcard{position:absolute;left:50%;width:calc(500 * var(--u));margin-left:calc(-250 * var(--u));top:calc(340 * var(--u));bottom:calc(-40 * var(--u));
-  z-index:2;border-radius:calc(140 * var(--u)) calc(140 * var(--u)) 0 0;overflow:hidden;
-  background:linear-gradient(180deg,#B9C3DE,#DCE2F0)}
-.gcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
-.js .gcard{transform:translateY(calc(-40 * var(--u)))}
-.js .gcard img{opacity:0}
+.athlete{position:absolute;inset:0;z-index:2;pointer-events:none}
+.athlete img{position:absolute;left:50%;margin-left:calc(-581 * var(--u));top:calc(92 * var(--u));
+  width:calc(1161 * var(--u));height:auto;max-width:none;transform-origin:50% 0;display:block}
+.js .athlete img{opacity:0;transform:translateY(calc(-236 * var(--u)))}
 h1{position:absolute;left:0;right:0;top:calc(120 * var(--u));margin:0;z-index:4;text-align:center;
   font-size:calc(64.5 * var(--u));line-height:.93;font-weight:760;letter-spacing:-.035em;text-transform:uppercase}
 .ln{display:block;overflow:hidden;white-space:pre}
@@ -195,8 +193,8 @@ h1 .stc{letter-spacing:-.01em}
   h1{top:calc(70 * var(--u));font-size:calc(27 * var(--u))}
   .ctas{top:calc(140 * var(--u))}
   .ctas .pill{height:calc(38 * var(--u));font-size:calc(11.5 * var(--u));padding:0 calc(16 * var(--u))}
-  .gcard{top:calc(196 * var(--u));width:calc(320 * var(--u));margin-left:calc(-160 * var(--u));border-radius:calc(90 * var(--u)) calc(90 * var(--u)) 0 0}
-  .js .gcard{transform:translateY(calc(-30 * var(--u)))}
+  .athlete img{top:calc(111 * var(--u));width:calc(620 * var(--u));margin-left:calc(-310 * var(--u))}
+  .js .athlete img{transform:translateY(calc(-150 * var(--u)))}
   .avs{left:calc(14 * var(--u));top:auto;bottom:calc(150 * var(--u))}
   .av{width:calc(34 * var(--u));height:calc(34 * var(--u));margin-right:calc(-10 * var(--u))}
   .copy{display:none}
@@ -288,9 +286,9 @@ h1 .stc{letter-spacing:-.01em}
       </g>
     </svg>
 
-    <div class="gcard">
-      <img id="hero-img" src="assets/guardias-seinseg.webp" width="504" height="504" fetchpriority="high"
-        alt="Dos guardias de SEINSEG con uniforme y detector de metales">
+    <div class="athlete">
+      <img id="hero-img" width="1528" height="2048" fetchpriority="high" alt=""
+        src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261114_120532_a504ce9e-4820-4193-8b7c-9b1abb1f45b9.png&amp;w=1528&amp;q=85">
     </div>
 
     <h1 aria-label="Seguridad profesional, siempre alerta">
@@ -304,8 +302,8 @@ h1 .stc{letter-spacing:-.01em}
     </div>
 
     <div class="avs ha" aria-hidden="true">
-      <span class="av crop" data-sheet="guards" data-cell="148,22,78,78" data-f=".5,.5"></span>
-      <span class="av crop" data-sheet="guards" data-cell="296,28,78,78" data-f=".5,.5"></span>
+      <span class="av crop" data-sheet="collage" data-cell="1452,1186,130,130" data-f=".5,.5"></span>
+      <span class="av crop" data-sheet="collage" data-cell="1200,1146,135,135" data-f=".5,.5"></span>
       <span class="av logo-tile"><img src="assets/seinseg-logo.webp" alt=""></span>
     </div>
 
@@ -324,7 +322,7 @@ h1 .stc{letter-spacing:-.01em}
       <p class="cword ha" id="cword" aria-hidden="true">SEINSEG</p>
       <div class="card c-right crop ha" data-sheet="app" data-cell="0,0,368,240" data-f=".05,.5" role="img" aria-label="Pantalla de acceso de la app SEINSEG HOME"></div>
       <div class="card c-centre">
-        <div class="c-photo crop" id="cphoto" data-sheet="guards" data-cell="0,0,504,504" data-f=".5,.1" role="img" aria-label="Guardias de SEINSEG en servicio"></div>
+        <div class="c-photo crop" id="cphoto" data-sheet="collage" data-cell="29,28,982,982" data-f=".5,.2" role="img" aria-label="Perfil de una persona con chaqueta de cuello alto"></div>
       </div>
       <div class="cp cp-tr ha">
         <h2 class="lbl">NUESTROS SERVICIOS</h2>
@@ -355,7 +353,7 @@ h1 .stc{letter-spacing:-.01em}
       </div>
       <div class="media">
         <div class="look l1 crop" data-sheet="app" data-cell="0,0,368,240" data-f=".5,.5" role="img" aria-label="App SEINSEG HOME: pantallas de ingreso y creación de cuenta"></div>
-        <div class="look crop" data-sheet="guards" data-cell="0,0,504,504" data-f=".5,.18" role="img" aria-label="Guardias de SEINSEG"></div>
+        <div class="look crop" data-sheet="collage" data-cell="1036,1036,982,983" data-f=".5,.62" role="img" aria-label="Tres personas con conjuntos de punto"></div>
         <div class="look logo-tile"><img src="assets/seinseg-logo.webp" alt="Escudo de SEINSEG" loading="lazy"></div>
       </div>
       <div class="mfoot">
@@ -390,7 +388,7 @@ h1 .stc{letter-spacing:-.01em}
           <dt>Teléfono</dt>
           <dd><a href="tel:+50433528996">Cel. 3352-8996</a></dd>
           <dt>Dirección</dt>
-          <dd>Condominios Toncontín, Edif. AlCCE<br>Tegucigalpa, Honduras</dd>
+          <dd>Condominios Toncontín, Edificio Alce<br>Tegucigalpa, Honduras</dd>
         </dl>
         <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Condominios%20Toncont%C3%ADn%2C%20Tegucigalpa%2C%20Honduras" target="_blank" rel="noopener">VER EN EL MAPA →</a>
       </address>
@@ -418,7 +416,7 @@ h1 .stc{letter-spacing:-.01em}
 
   /* ---------- image sheets & crops ---------- */
   var SHEETS = {
-    guards: { url: 'assets/guardias-seinseg.webp', w: 504, h: 504 },
+    collage: { url: 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent('https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261114_120327_e42374b9-471e-4799-9dca-07fe8b4d6536.png') + '&w=2048&q=85', w: 2048, h: 2048 },
     app:    { url: 'assets/app-seinseg-home.webp', w: 368, h: 240 }
   };
   var crops = $$('[data-cell]').map(function(el){
@@ -554,7 +552,7 @@ h1 .stc{letter-spacing:-.01em}
   /* ---------- hero intro ---------- */
   var started = false, failed = false;
   var failsafe = setTimeout(function(){ if(!started){ failed = true; html.classList.remove('js'); } }, 6000);
-  var img = $('#hero-img'), gcard = $('.gcard');
+  var img = $('#hero-img');
   var imgReady = Promise.race([
     (img.decode ? img.decode() : Promise.resolve()).catch(function(){}),
     new Promise(function(r){ setTimeout(r, 4000); })
@@ -569,9 +567,9 @@ h1 .stc{letter-spacing:-.01em}
     fade([$('.nav-l'), $('.nav-r')], 550, 0);
     img.style.opacity = '1';
     strip(img, { dur: 650, pitch: (ph ? 50 : 83) * U, phase: (ph ? 90 : 98) * U, ease: bez(.3, 0, .2, 1) });
-    gcard.animate([{ transform: 'translateY(' + (-(ph ? 30 : 40) * U) + 'px)' }, { transform: 'translateY(0px)' }],
+    img.animate([{ transform: 'translateY(' + (-(ph ? 150 : 236) * U) + 'px)' }, { transform: 'translateY(0px)' }],
       { duration: 620, delay: 1020, easing: 'cubic-bezier(.3,0,.15,1)', fill: 'both' })
-      .finished.then(function(){ gcard.style.transform = 'none'; });
+      .finished.then(function(){ img.style.transform = 'none'; });
     fade($('.rays'), 600, 1100);
     fade($('.appcard'), 550, 1130);
     fade([$('.avs'), $('.copy')], 350, 1240);
