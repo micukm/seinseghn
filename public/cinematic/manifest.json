@@ -1,15 +1,47 @@
 {
-  "version": "ee1729336c",
-  "generatedAt": "2026-12-01T03:53:24.904Z",
+  "version": "73c3f0e6d7",
+  "generatedAt": "2026-12-01T04:18:00.974Z",
   "scenes": {
     "01-guard-intro": {
       "id": "01-guard-intro",
-      "kind": "still",
+      "kind": "video",
       "poster": {
         "desktop": "/cinematic/posters/01-guard-intro.webp",
-        "width": 1920,
-        "height": 1086,
+        "width": 1280,
+        "height": 720,
         "mobile": "/cinematic/posters/01-guard-intro-mobile.webp"
+      },
+      "video": {
+        "desktop": {
+          "src": "/cinematic/01-guard-intro.mp4",
+          "width": 1280,
+          "height": 720,
+          "duration": 6.041667
+        },
+        "mobile": {
+          "src": "/cinematic/mobile/01-guard-intro.mp4",
+          "width": 720,
+          "height": 960,
+          "duration": 6.041667
+        }
+      },
+      "sequence": {
+        "desktop": {
+          "pattern": "/cinematic/frames/01-guard-intro/desktop/{frame}.webp",
+          "count": 73,
+          "pad": 4,
+          "fps": 12,
+          "width": 1440,
+          "height": 810
+        },
+        "mobile": {
+          "pattern": "/cinematic/frames/01-guard-intro/mobile/{frame}.webp",
+          "count": 60,
+          "pad": 4,
+          "fps": 10,
+          "width": 720,
+          "height": 960
+        }
       }
     },
     "02-residential-entrance": {
@@ -224,12 +256,44 @@
     },
     "07-corporate-security": {
       "id": "07-corporate-security",
-      "kind": "still",
+      "kind": "video",
       "poster": {
         "desktop": "/cinematic/posters/07-corporate-security.webp",
-        "width": 1920,
-        "height": 1086,
+        "width": 1280,
+        "height": 720,
         "mobile": "/cinematic/posters/07-corporate-security-mobile.webp"
+      },
+      "video": {
+        "desktop": {
+          "src": "/cinematic/07-corporate-security.mp4",
+          "width": 1280,
+          "height": 720,
+          "duration": 6.041667
+        },
+        "mobile": {
+          "src": "/cinematic/mobile/07-corporate-security.mp4",
+          "width": 720,
+          "height": 960,
+          "duration": 6.041667
+        }
+      },
+      "sequence": {
+        "desktop": {
+          "pattern": "/cinematic/frames/07-corporate-security/desktop/{frame}.webp",
+          "count": 73,
+          "pad": 4,
+          "fps": 12,
+          "width": 1440,
+          "height": 810
+        },
+        "mobile": {
+          "pattern": "/cinematic/frames/07-corporate-security/mobile/{frame}.webp",
+          "count": 60,
+          "pad": 4,
+          "fps": 10,
+          "width": 720,
+          "height": 960
+        }
       }
     },
     "08-peace-of-mind": {

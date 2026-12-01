@@ -41,19 +41,17 @@ Tips:
 * 6–8 s per clip is plenty: scroll length, not clip length, controls the pacing.
 * After downloading, follow README §4 (`npm run cinematic:prepare`).
 
-## Rendered clips (MAGI-2, 8 s, 1920×1080, 25 fps)
+## Rendered clips
 
-| Scene | Video job | Status |
-|-------|-----------|--------|
-| 02 | `944f4640-c780-4829-9600-e172548dcb0a` | ✅ in use |
-| 03 | `c4a5811b-4069-4241-9749-e5710992cfc1` | ✅ in use |
-| 04 | `5b24c92a-97b5-43e0-863b-ba1fd021cf3c` | ✅ in use |
-| 05 | `d7386d7c-9699-47ca-b2fc-c5410e5d52f6` | ✅ in use |
-| 06 | `13b1f064-1ac0-4258-aa6c-339459c21794` | ✅ in use |
-| 08 | `733d12d0-9271-46e2-bddf-89eafae284dc` | ✅ in use |
-| 01 | — | MAGI-2 content filter rejected every attempt (false positive, refunded). Still + virtual camera in use. Alternate medium-shot keyframe: `3cad5705-6e4b-46c0-8efd-cf27c86e2458` |
-| 07 | — | Same as 01. Alternate keyframe: `0b6bf325-a01d-4232-94fb-17630f292710` |
+| Scene | Video job | Model |
+|-------|-----------|-------|
+| 02 | `944f4640-c780-4829-9600-e172548dcb0a` | MAGI-2 · 8 s · 1080p |
+| 03 | `c4a5811b-4069-4241-9749-e5710992cfc1` | MAGI-2 · 8 s · 1080p |
+| 04 | `5b24c92a-97b5-43e0-863b-ba1fd021cf3c` | MAGI-2 · 8 s · 1080p |
+| 05 | `d7386d7c-9699-47ca-b2fc-c5410e5d52f6` | MAGI-2 · 8 s · 1080p |
+| 06 | `13b1f064-1ac0-4258-aa6c-339459c21794` | MAGI-2 · 8 s · 1080p |
+| 08 | `733d12d0-9271-46e2-bddf-89eafae284dc` | MAGI-2 · 8 s · 1080p |
+| 01 | `f385beeb-0660-4d60-8f4a-3f165c0802ae` | Seedance 2.5 · 6 s · 720p (MAGI-2's filter rejected this shot) |
+| 07 | `d3e1b448-351a-4f5c-b4fc-00c03c9d69ff` | Seedance 2.5 · 6 s · 720p (MAGI-2's filter rejected this shot) |
 
-To add 01/07 later, render them with another model (e.g. Seedance 2.5) or from the Higgsfield web app,
-save as `media-src/cinematic/01-guard-intro.mp4` / `07-corporate-security.mp4`, delete the matching `.png`,
-and run `npm run cinematic:prepare`.
+To replace any clip: save it as `media-src/cinematic/<id>.mp4` and run `npm run cinematic:prepare`.
