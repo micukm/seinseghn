@@ -1,0 +1,17 @@
+{
+  "$comment": "Shared by src/config/cinematic.ts and scripts/prepare-cinematic.mjs. 'id' is the file name (without extension) expected in media-src/cinematic/ and produced in public/cinematic/. 'focalX'/'focalY' (0-1) choose where the mobile crop is centered.",
+  "output": {
+    "desktop": { "width": 1600, "fps": 15, "webpQuality": 72, "videoWidth": 1920, "videoCrf": 23 },
+    "mobile": { "width": 768, "aspect": "3:4", "fps": 12, "webpQuality": 68, "videoWidth": 720, "videoCrf": 26 }
+  },
+  "scenes": [
+    { "id": "01-guard-intro", "focalX": 0.68, "focalY": 0.4 },
+    { "id": "02-residential-entrance", "focalX": 0.84, "focalY": 0.55 },
+    { "id": "03-qr-access", "focalX": 0.62, "focalY": 0.45 },
+    { "id": "04-barrier-opening", "focalX": 0.62, "focalY": 0.55 },
+    { "id": "05-surveillance-cameras", "focalX": 0.78, "focalY": 0.45 },
+    { "id": "06-monitoring-center", "focalX": 0.5, "focalY": 0.5 },
+    { "id": "07-corporate-security", "focalX": 0.72, "focalY": 0.55 },
+    { "id": "08-peace-of-mind", "focalX": 0.3, "focalY": 0.6 }
+  ]
+}

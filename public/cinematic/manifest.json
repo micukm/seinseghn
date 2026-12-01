@@ -1,0 +1,86 @@
+{
+  "version": "b57dda32d7",
+  "generatedAt": "2026-12-01T03:31:35.485Z",
+  "scenes": {
+    "01-guard-intro": {
+      "id": "01-guard-intro",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/01-guard-intro.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/01-guard-intro-mobile.webp"
+      }
+    },
+    "02-residential-entrance": {
+      "id": "02-residential-entrance",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/02-residential-entrance.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/02-residential-entrance-mobile.webp"
+      }
+    },
+    "03-qr-access": {
+      "id": "03-qr-access",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/03-qr-access.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/03-qr-access-mobile.webp"
+      }
+    },
+    "04-barrier-opening": {
+      "id": "04-barrier-opening",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/04-barrier-opening.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/04-barrier-opening-mobile.webp"
+      }
+    },
+    "05-surveillance-cameras": {
+      "id": "05-surveillance-cameras",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/05-surveillance-cameras.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/05-surveillance-cameras-mobile.webp"
+      }
+    },
+    "06-monitoring-center": {
+      "id": "06-monitoring-center",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/06-monitoring-center.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/06-monitoring-center-mobile.webp"
+      }
+    },
+    "07-corporate-security": {
+      "id": "07-corporate-security",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/07-corporate-security.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/07-corporate-security-mobile.webp"
+      }
+    },
+    "08-peace-of-mind": {
+      "id": "08-peace-of-mind",
+      "kind": "still",
+      "poster": {
+        "desktop": "/cinematic/posters/08-peace-of-mind.webp",
+        "width": 1920,
+        "height": 1086,
+        "mobile": "/cinematic/posters/08-peace-of-mind-mobile.webp"
+      }
+    }
+  }
+}

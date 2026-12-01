@@ -1,5 +1,11 @@
 .git
-*
-!index.html
-!assets
-!assets/**
+node_modules
+.next
+out
+media-src
+*.md
+!README.md
+.env
+.env*.local
+Dockerfile
+.dockerignore
