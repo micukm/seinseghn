@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env*.local
+.DS_Store
+# Raw Higgsfield masters stay out of git (large). Optimized output lives in public/cinematic.
+media-src/cinematic/*
+!media-src/cinematic/.gitkeep
+media-src/stills/
+media-src/.stamps
+.docker-test
