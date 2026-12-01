@@ -45,7 +45,7 @@ Tips:
 
 | Scene | Video job | Model |
 |-------|-----------|-------|
-| 02 | `944f4640-c780-4829-9600-e172548dcb0a` | MAGI-2 · 8 s · 1080p |
+| 02 | `dd61bd5e-0904-4b50-b450-29cafb26caef` | MAGI-2 · 8 s · 1080p (re-render: SUV stays on the road) |
 | 03 | `c4a5811b-4069-4241-9749-e5710992cfc1` | MAGI-2 · 8 s · 1080p |
 | 04 | `5b24c92a-97b5-43e0-863b-ba1fd021cf3c` | MAGI-2 · 8 s · 1080p |
 | 05 | `d7386d7c-9699-47ca-b2fc-c5410e5d52f6` | MAGI-2 · 8 s · 1080p |
