@@ -61,7 +61,7 @@ src/
     api/contact/route.ts    Contact form endpoint (validates + forwards to your webhook)
     sitemap.ts, robots.ts, icon.png, apple-icon.png
 scripts/prepare-cinematic.mjs   FFmpeg pipeline → public/cinematic + manifest.json
-media-src/cinematic/            Drop raw Higgsfield masters here (git-ignored)
+media-src/cinematic/            Original Higgsfield masters (backup; excluded from the Docker image)
 public/cinematic/               Generated, optimized cinematic assets (committed)
 public/app/                     Real SEINSEG HOME screenshots
 public/brand/                   SEINSEG logos
